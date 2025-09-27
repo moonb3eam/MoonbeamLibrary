@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign Up - Moonbeam</title>
+  <link rel="stylesheet" href="../Css/style.css" />
+</head>
+<body class="signup">
+  <header>
+    <div class="header-left"><h1><strong>Moonbeam Library</strong></h1></div>
+    <nav class="header-right">
+      <ul>
+        <li><a href="sign up.html">Sign Up</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html">Index</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="details.html">Details</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="signup-form-container">
+      <form id="signupForm" method="post" novalidate>
+        <h2>Create Account</h2>
+        <input type="text" name="firstName" placeholder="First Name" required />
+        <div id="firstNameError" style="color:red; font-size:14px;"></div>
+
+        <input type="text" name="lastName" placeholder="Last Name" required />
+        <div id="lastNameError" style="color:red; font-size:14px;"></div>
+
+        <input type="email" name="email" placeholder="Email" required />
+        <div id="emailError" style="color:red; font-size:14px;"></div>
+
+        <input type="password" name="password" placeholder="Password" required />
+        <div id="passwordError" style="color:red; font-size:14px;"></div>
+
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+  </main>
+
+  <footer><strong>&copy; 2025 Moonbeam</strong></footer>
+  <script src="../Jv/script.js"></script>
+</body>
+</html>

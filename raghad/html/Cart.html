@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart - Moonbeam</title>
+  <!-- تم تعديل مسار CSS ليناسب مجلد Css -->
+  <link rel="stylesheet" href="../Css/style.css" />
+  <style>
+    .cart-container {
+      max-width: 800px;
+      margin: 50px auto;
+      background: rgba(255,255,255,0.9);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+      padding: 10px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .cart-item-details {
+      flex: 1;
+      margin-left: 15px;
+    }
+
+    .cart-item-actions {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .cart-total {
+      text-align: right;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+
+    .cart-buttons {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .cart-buttons a {
+      text-decoration: none;
+      padding: 10px 20px;
+      background: #ee6aac;
+      color: #fff;
+      border-radius: 5px;
+      margin: 0 10px;
+      transition: 0.3s;
+    }
+
+    .cart-buttons a:hover {
+      background: #d5558a;
+    }
+
+    input[type="number"] {
+      width: 60px;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body class="cart">
+  <header>
+    <div class="header-left"><h1><strong>Moonbeam Library</strong></h1></div>
+    <nav class="header-right">
+      <ul>
+        <li><a href="sign up.html">Sign Up</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html">Index</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="details.html">Details</a></li>
+        <li><a href="cart.html" class="active">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="cart-container">
+      <h2>Your Cart</h2>
+      <!-- كتب السلة تظهر هنا -->
+      <div id="cart-items">
+        <!-- سيتم تعبئته بالجافا سكربت لاحقًا -->
+      </div>
+
+      <!-- المجموع الكلي -->
+      <div class="cart-total">
+        Total: $<span id="total-price">0</span>
+      </div>
+
+      <!-- أزرار التنقل -->
+      <div class="cart-buttons">
+        <a href="products.html">+ Add More Books</a>
+        <a href="#">Proceed to Checkout</a>
+      </div>
+    </div>
+  </main>
+
+  <footer><strong>&copy; 2025 Moonbeam</strong></footer>
+
+  <!-- ربط ملف JS لو موجود -->
+  <script src="../Jv/script.js"></script>
+</body>
+</html>

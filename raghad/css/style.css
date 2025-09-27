@@ -1,0 +1,1124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(245,222,179,0.85);
+    padding: 15px 20px;
+    backdrop-filter: blur(5px);
+}
+
+header .site-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+}
+
+header nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    background: #ffe4e1;
+    border-radius: 5px;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    background: rgba(245, 230, 211, 0.9);
+    color: #000000;
+    padding: 20px 0;
+    margin-top: auto;
+}
+
+form, .signup-form-container, .login-form-container, .contact-form-container {
+    max-width: 450px;
+    margin: 50px auto;
+    background: rgba(255,255,255,0.8);
+    padding: 30px 40px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+form input, form button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background-color: #f47e90;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: rgb(232, 87, 123);
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.book-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    justify-items: center;
+}
+
+.book-flip {
+    width: 150px;
+    height: 225px;
+    perspective: 1000px;
+    position: relative;
+}
+
+.book-flip .front, .book-flip .back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.6s;
+}
+
+.book-flip .front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book-flip .back {
+    background: rgba(255,255,255,0.95);
+    color: #333;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.book-flip:hover .front {
+    transform: rotateY(180deg);
+}
+
+.book-flip:hover .back {
+    transform: rotateY(0);
+}
+
+.buy-btn, .view-btn {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #ffb6c1;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.buy-btn:hover, .view-btn:hover {
+    background-color: #ff99aa;
+}
+
+
+
+.customer-reviews-wrapper {
+  position: relative;
+  width: 80%;
+  margin: 0 auto 50px auto;
+  overflow: hidden;
+}
+
+.customer-reviews {
+  display: flex;
+  gap: 20px; /* المسافة بين التعليقات شفافة */
+  transition: transform 0.5s ease;
+}
+
+.customer-reviews article {
+  background: #fff; /* خلفية بيضاء لكل تعليق */
+  padding: 15px;
+  border-radius: 10px;
+  min-width: 300px;
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.review-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  color: #333;
+  cursor: pointer;
+  user-select: none;
+  background: rgba(255,255,255,0.6);
+  padding: 5px 10px;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.review-arrow.left {
+  left: 0;
+}
+
+.review-arrow.right {
+  right: 0;
+}
+
+
+
+.contact-map iframe {
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+body.signup, body.login, body.about, body.contact {
+    background: url('../image/roro1.jpg') no-repeat center center/cover;
+}
+
+body.index, body.products, body.details {
+    background: url('../image/roro2.jpg.png') no-repeat center center/cover;
+}
+
+body.other {
+    background: url('../image/roro3.jpg.png') no-repeat center center/cover;
+}
+@media(max-width:768px){
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .book-gallery {
+        grid-template-columns: 1fr;
+        gap: 30px;
+
+}
+    .book-flip {
+        width: 120px;
+        height: 180px;
+    }
+}
+
+
+
+.best-sellers{
+    text-align: left; /* محاذاة للنص لليسار */
+    font-weight: bold;
+    font-size: 18px;
+    color: #000000; /* أو اللون اللي تبغاه */
+    margin-bottom: 10px;
+}
+
+
+
+.category h2 {
+    width: 100%;       /* يشغل كامل العرض */
+    text-align: left;  /* بمحاذاة اليسار */
+    margin-left: 20px; /* مسافة من الطرف */
+    margin-bottom: 20px; /* مسافة عن الكتب */
+}
+
+body.cart {
+    background: url('../image/roro3.jpg.png') no-repeat center center/cover;
+}
+
+
+
+
+
+/* details.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body.details {
+    background: url('../image/roro3.jpg.png') no-repeat center center/cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header مثل الهوم */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(245,222,179,0.85);
+    padding: 15px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(5px);
+}
+
+header .header-left h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #000000;
+}
+
+header nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover, header nav ul li a.active {
+    background: #ffe4e1;
+    border-radius: 5px;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.details-container {
+    display: flex;
+    gap: 40px;
+    background: rgba(255,255,255,0.9);
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 900px;
+    flex-wrap: wrap;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.book-cover img {
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.book-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+.book-info h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.book-info p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.add-to-cart-btn {
+    padding: 10px 15px;
+    background-color: #ee6aac;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    width: fit-content;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #ee6aac;
+}
+
+/* Footer مثل الهوم */
+footer {
+    width: 100%;
+    text-align: center;
+    background: rgba(245, 230, 211, 0.9);
+    color: #000000;
+    padding: 20px 0;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* يجعل الجسم يغطي ارتفاع الصفحة بالكامل */
+}
+
+main {
+    flex: 1; /* يوسع المساحة بين الهيدر والفوتر */
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    background: rgba(245, 230, 211, 0.9);
+    color: #000000;
+    padding: 20px 0;
+    flex-shrink: 0; /* يمنع الفوتر من الانكماش */
+}
+
+/* ---------------------------
+   Global Styles (كما في باقي الصفحات)
+---------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ---------------------------
+   Background for About Page
+---------------------------- */
+body.about {
+  background: url('../image/roro3.jpg.png') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------------------------
+   Header & Navigation
+---------------------------- */
+header {
+  background: rgba(242, 212, 155, 0.85);
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-left h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+}
+
+header nav ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  padding: 5px 10px;
+  transition: 0.3s;
+}
+
+header nav ul li a:hover,
+header nav ul
+
+li a.active {
+  background: #ffe4e1;
+  border-radius: 5px;
+}
+
+/* ---------------------------
+   Main Section
+---------------------------- */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  gap: 30px;
+  flex-direction: column;
+}
+
+.about-section {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: center;
+}
+
+.about-text {
+  background: rgba(255, 255, 255, 0.8);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.about-text h2 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #e91c71;
+}
+
+/* ---------------------------
+   Video Container
+---------------------------- */
+.about-video {
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+.about-video video {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+}
+
+/* ---------------------------
+   Footer
+---------------------------- */
+footer {
+  width: 100%;
+  text-align: center;
+  background: rgba(242, 212, 155, 0.85);
+  color: #000000;
+  padding: 20px 0;
+  flex-shrink: 0;
+}
+
+
+
+.about-section, .about-video {
+    background: none;      /* إزالة أي لون خلفية */
+    padding: 0;            /* إزالة الحشوة */
+    margin: 0;             /* إزالة المسافة حول القسم */
+}
+
+.about-video video {
+    width: 500px;          /* مربع */
+    height: 300px;
+    object-fit: cover;     
+    display: block;        
+    margin: 0 auto;        /* لمركزة الفيديو أفقياً */
+    border-radius: 0;      /* بدون حواف بيضاء */
+    box-shadow: none;      /* إزالة أي ظل */
+}
+
+
+.books-slider .slider-track img {
+    width: 150px;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 10px; /* نفس الفليب */
+}
+
+
+
+
+
+
+/* ---------------------------
+   Best Sellers - فليب الكتب
+--------------------------- */
+.best-sellers {
+    margin: 30px 50px 20px 50px;
+    color: #fff;
+    font-size: 20px;
+}
+
+.book-gallery {
+    display: flex;
+    gap: 50px; /* المسافة بين الكتب */
+    overflow-x: auto;
+    padding-bottom: 20px;
+}
+
+.book-flip {
+    width: 150px;
+    height: 225px;
+    perspective: 1000px;
+    position: relative;
+}
+
+.book-flip .front, .book-flip .back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.6s;
+}
+
+.book-flip .front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book-flip .back {
+    background: rgba(255,255,255,0.95);
+    color: #333;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+}
+
+/* ---------------------------
+   Slider - الصور الصغيرة العائمة
+--------------------------- */
+.books-slider {
+    margin: 20px 0;
+    position: relative;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.books-slider .slider-track {
+    display: flex;
+    gap: 50px;
+    transition: transform 0.5s ease-in-out;
+}
+
+.books-slider .slider-track img {
+    width: 150px;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* أسهم السلايدر */
+.books-slider .slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 30px;
+    color: #fff;
+    cursor: pointer;
+    user-select: none;
+    background: rgba(0,0,0,0.3);
+    border-radius: 50%;
+    padding: 5px 10px;
+}
+
+.books-slider .slider-arrow.left {
+    left: 10px;
+}
+
+.books-slider .slider-arrow.right {
+    right: 10px;
+}
+
+/* ---------------------------
+   تعليقات العملاء
+--------------------------- */
+.customer-reviews-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin: 40px 0;
+}
+
+.customer-reviews {
+    display: flex;
+    overflow: hidden;
+    width: 400px;
+}
+
+.customer-reviews article {
+    min-width: 100%;
+    background: rgba(255,255,255,0.95);
+    bo
+
+rder-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* أسهم التعليقات */
+.review-arrow {
+    font-size: 30px;
+    cursor: pointer;
+    user-select: none;
+    color: #333;
+    padding: 5px;
+    margin: 0 10px;
+}
+
+
+
+/* ----------------- About Page Styles ----------------- */
+
+/* الخلفية + body */
+body.about {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url("../image/roro2.jpg.png") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(255,255,255,0.9);
+}
+
+header h1 {
+  font-size: 28px;
+  color: #333;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+header nav ul li a.active {
+  color: #000000;
+}
+
+/* Main Section */
+.about-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  gap: 30px;
+}
+
+/* Text */
+.about-text {
+  text-align: center;
+  max-width: 900px;
+  color: #000; /* لون الخط أسود */
+}
+
+.about-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Video */
+.about-video video {
+  width: 100%;        /* ياخذ عرض العنصر الأب بالكامل */
+  max-width: 1000px;   /* أقصى عرض تريدينه، ممكن تزيدين */
+  border-radius: 10px; /* زوايا دائرية بسيطة */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2); /* ظل جميل */
+}
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255,255,255,0.9);
+  font-weight: bold;
+  color: #333;
+}
+
+/* ----------------- Responsive ----------------- */
+@media (min-width: 768px) {
+  .about-section {
+    flex-direction: column; /* النص + الفيديو جنب بعض */
+    gap: 50px;
+  }
+
+  .about-text {
+    text-align: center;
+  }
+}
+
+@media (max-width: 767px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .about-section {
+    padding: 30px 15px;
+  }
+}
+
+
+
+/* ----------------- Contact Page Styles ----------------- */
+
+body.contact {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url("../image/contact-bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(255,255,255,0.9);
+}
+
+header h1 {
+  font-size: 28px;
+  color: #333;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+header nav ul li a.active {
+  color: #ee6aac;
+}
+
+/* Main container */
+.contact-form-container {
+  max-width: 600px;
+  margin: 50px auto 20px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Contact info links */
+.contact-form-container p {
+  font-size: 18px;
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.contact-form-container a {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-form-container a:hover {
+  color: #ee6aac;
+}
+
+/* الأيقونات بجانب الروابط */
+.contact-form-container a i {
+  font-size: 20px;
+}
+
+/* Map */
+.contact-map {
+  max-width: 800px;
+  margin: 0 auto 50px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-map iframe {
+  width: 100%;
+  max-width: 600px;
+  height: 350px;
+  border: 0;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255,255,255,0.9);
+  font-weight: bold;
+  color: #333;
+}
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 767px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .contact-form-container {
+    width: 90%;
+    margin: 30px auto
+
+;
+    padding: 20px;
+  }
+
+  .contact-map iframe {
+    height: 250px;
+  }
+}
+
+
+
+/* ----------------- Contact Page Styles ----------------- */
+
+body.contact {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: url("../image/roro1.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: rgba(242, 212, 155, 0.85);
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-left h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+}
+
+header nav ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #000000;
+  padding: 5px 10px;
+  transition: 0.3s;
+}
+
+header nav ul li a:hover,
+header nav ul li a.active {
+  background: #ffe4e1;
+  border-radius: 5px;
+}
+/* Main container */
+.contact-form-container {
+  max-width: 600px;
+  margin: 50px auto 20px auto;
+  background: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* Contact info links */
+.contact-form-container p {
+  font-size: 18px;
+  margin: 15px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.contact-form-container a {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-form-container a:hover {
+  color: #ee6aac;
+}
+
+/* الأيقونات بجانب الروابط */
+.contact-form-container a i {
+  font-size: 20px;
+}
+
+/* Map */
+.contact-map {
+  max-width: 800px;
+  margin: 0 auto 50px auto;
+  display: flex;
+  justify-content: center;
+}
+
+.contact-map iframe {
+  width: 100%;
+  max-width: 600px;
+  height: 350px;
+  border: 0;
+  border-radius: 10px;
+}
+
+/* ---------------------------
+   Footer
+---------------------------- */
+footer {
+  width: 100%;
+  text-align: center;
+  background: rgba(242, 212, 155, 0.85);
+  color: #000000;
+  padding: 20px 0;
+  flex-shrink: 0;
+}
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 767px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .contact-form-container {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+  }
+
+  .contact-map iframe {
+    height: 250px;
+  }
+}
+
+.home-section {
+  position: relative;
+  width: 100%;
+  height: 400px; /* ارتفاع مناسب */
+  background: url('images/your-background.jpg') no-repeat center center/cover;
+}
+
+.floating-text {
+  position: absolute;
+  top: 20px;   /* المسافة من الأعلى */
+  left: 20px;  /* المسافة من اليسار */
+  background-color: rgba(255, 255, 255, 0.85); /* مربع أبيض نصف شفاف */
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  max-width: 600px;
+  min-height: 120px;
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: left;
+}
+/* Home Page - تقليل المسافة بين الترحيب وBest Sellers */
+.home-intro {
+    margin-bottom: 0px; /* بدل ما كانت أكبر، خليها 20px */
+}
+
+.best-sellers {
+    margin-top: 0; /* إزالة أي مسافة إضافية فوق الكتب */
+}
+
+.book-flip .discount{
+  position: absolute;
+  top:10px;
+  left:10px;
+  color: red;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 6px ;
+  border-radius: 5px;
+  z-index: 5;
+}

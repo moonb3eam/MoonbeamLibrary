@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moonbeam Library - Products</title>
+<!-- تعديل مسار CSS ليناسب مجلد Css -->
+<link rel="stylesheet" href="../Css/style.css">
+</head>
+<body class="products">
+<header>
+  <div class="header-left"><h1><strong>Moonbeam Library</strong></h1></div>
+  <nav class="header-right">
+    <ul>
+      <li><a href="sign up.html">Sign Up</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="index.html">Index</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="details.html">Details</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <!-- قسم البرمجة -->
+  <section class="section-category">
+    <h2>Programming</h2>
+    <div class="book-gallery">
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/the_pragmatic_programmer.jpg" alt="The Pragmatic Programmer">
+        </div>
+        <div class="back">
+          <h3>The Pragmatic Programmer</h3>
+          <p>Andrew Hunt</p>
+          <p>"Care about your craft."</p>
+          <p>Price: $15</p>
+          <p>Sold: 120 | Remaining: 3</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(1)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/clean_code.jpg" alt="Clean Code">
+        </div>
+        <div class="back">
+          <h3>Clean Code</h3>
+          <p>Robert C. Martin</p>
+          <p>"Clean code always looks like it was written by someone who cares."</p>
+          <p>Price: $23</p>
+          <p>Sold: 61 | Remaining: 9</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(2)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/eloquent_javascript.jpg" alt="Eloquent JavaScript">
+        </div>
+        <div class="back">
+          <h3>Eloquent JavaScript</h3>
+          <p>Marijn Haverbeke</p>
+          <p>"A modern introduction to programming."</p>
+          <p>Price: $20</p>
+          <p>Sold: 80 | Remaining: 10</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(3)">View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الروايات -->
+  <section class="section-category">
+    <h2>Novels</h2>
+    <div class="book-gallery">
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/to_kill_a_mockingbird.jpg" alt="To Kill a Mockingbird">
+        </div>
+        <div class="back">
+          <h3>To Kill a Mockingbird</h3>
+          <p>Harper Lee</p>
+          <p>"A story about justice and race."</p>
+          <p>Price: $12</p>
+          <p>Sold: 150 | Remaining: 5</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(4)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/pride_and_prejudice.jpg" alt="Pride and Prejudice">
+        </div>
+        <div class="back">
+          <h3>Pride and Prejudice</h3>
+          <p>Jane Austen</p>
+          <p>"Love and social class in 19th century England."</p>
+          <p>Price: $10</p>
+          <p>Sold: 100 | Remaining: 7</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(5)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/the_great_gatsby.jpg" alt="The Great Gatsby">
+          </div>
+        <div class="back">
+          <h3>The Great Gatsby</h3>
+          <p>F. Scott Fitzgerald</p>
+          <p>"A story of love, wealth, and the American dream."</p>
+          <p>Price: $14</p>
+          <p>Sold: 95 | Remaining: 8</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(6)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/the_alchemist.jpg" alt="The Alchemist">
+        </div>
+        <div class="back">
+          <h3>The Alchemist</h3>
+          <p>Paulo Coelho</p>
+          <p>"It's the possibility of having a dream come true that makes life interesting."</p>
+          <p>Price: $8</p>
+          <p>Sold: 250 | Remaining: 10</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(7)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/1984.jpg" alt="1984">
+        </div>
+        <div class="back">
+          <h3>1984</h3>
+          <p>George Orwell</p>
+          <p>"A dystopian society under totalitarian rule."</p>
+          <p>Price: $13</p>
+          <p>Sold: 110 | Remaining: 6</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(8)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/the_catcher_in_the_rye.jpg" alt="The Catcher in the Rye">
+        </div>
+        <div class="back">
+          <h3>The Catcher in the Rye</h3>
+          <p>J.D. Salinger</p>
+          <p>"A story about teenage rebellion and identity."</p>
+          <p>Price: $11</p>
+          <p>Sold: 90 | Remaining: 4</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(9)">View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم علم النفس -->
+  <section class="section-category">
+    <h2>Psychology</h2>
+    <div class="book-gallery">
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/thinking_fast_and_slow.jpg" alt="Thinking, Fast and Slow">
+        </div>
+        <div class="back">
+          <h3>Thinking, Fast and Slow</h3>
+          <p>Daniel Kahneman</p>
+          <p>"How fast and slow thinking affects decisions."</p>
+          <p>Price: $18</p>
+          <p>Sold: 70 | Remaining: 15</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(10)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/atomic_habits.jpg" alt="Atomic Habits">
+        </div>
+        <div class="back">
+          <h3>Atomic Habits</h3>
+          <p>James Clear</p>
+          <p>"Small habits make a big difference."</p>
+          <p>Price: $19</p>
+          <p>Sold: 130 | Remaining: 50</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(11)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/the_power_of_habit.jpg" alt="The Power of Habit">
+        </div>
+        <div class="back">
+          <h3>The Power of Habit</h3>
+          <p>Charles Duhigg</p>
+          <p>"How habits are formed and changed."</p>
+          <p>Price: $17</p>
+          <p>Sold: 65 | Remaining: 20</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(12)">View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم التاريخ -->
+  <section class="section-category">
+    <h2>History</h2>
+    <div class="book-gallery">
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/sapiens.jpg" alt="Sapiens: A Brief History of Humankind">
+        </div>
+        <div class="back">
+          <h3>Sapiens: A Brief History of Humankind</h3>
+          <p>Yuval Noah Harari</p>
+          <p>"A brief history of humankind."</p>
+          <p>Price: $25</p>
+          <p>Sold: 55 | Remaining: 10</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(13)">View Details</button>
+        </div>
+      </div>
+
+      <div class="book-flip">
+        <div class="front">
+          <img src="../Image/home_deus.jpg" alt="Homo Deus">
+        </div>
+        <div class="back">
+          <h3>Homo Deus</h3>
+          <p>Yuval Noah Harari</p>
+          <p>"Future of humanity and AI."</p>
+          <p>Price: $22</p>
+          <p>Sold: 40 | Remaining: 15</p>
+          <div class="discount">20% off</div>
+          <button onclick="viewDetails(14)">View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم السيرة الذاتية -->
+  <section class="section-category">
+    <h2>Biography / Real
